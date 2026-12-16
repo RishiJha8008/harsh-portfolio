@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" class="case-study-page-html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>SAVW Internship Report | Harsh Bhawsar</title>
+  <meta name="description" content="UX Research Internship Report at Škoda Auto Volkswagen India Pvt. Ltd. (Technology Center Pune) by Harsh Bhawsar.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Harsh Bhawsar">
+  <meta property="og:title" content="SAVW Internship Report | Harsh Bhawsar">
+  <meta property="og:description" content="UX Research Internship Report at Škoda Auto Volkswagen India Pvt. Ltd. (Technology Center Pune) by Harsh Bhawsar.">
+  <meta property="og:image" content="assets/harsh/covers/skoda.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SAVW Internship Report | Harsh Bhawsar">
+  <meta name="twitter:description" content="UX Research Internship Report at Škoda Auto Volkswagen India Pvt. Ltd. (Technology Center Pune) by Harsh Bhawsar.">
+  <meta name="twitter:image" content="assets/harsh/covers/skoda.webp">
+  <link rel="icon" type="image/webp" href="assets/harsh-favicon.webp?v=2">
+  <link rel="apple-touch-icon" href="assets/harsh-favicon.webp?v=2">
+  <link rel="shortcut icon" href="favicon.ico?v=5">
+
+  <link rel="preload" href="assets/fonts/SemiSqueezedMedium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/PPNeueMontrealMono-Book.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Graphik-Regular-Web.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/splitting.css">
+  <link rel="stylesheet" href="css/style.css?v=92.0">
+  <link rel="stylesheet" href="css/case-study.css?v=100.0">
+
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body class="case-study-page">
+
+  <div class="wrapper">
+
+    <!-- ===== TOP HEADER ===== -->
+    <header id="top">
+      <div class="header__inner">
+        <a href="index.html" class="logo"><span>harsh bhawsar</span></a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html"><span>Home</span></a>
+          <a href="about.html"><span>About</span></a>
+          <a href="play.html"><span>Play</span></a>
+          <a href="assets/Harsh_Bhawsar_Resume.pdf" target="_blank" rel="noopener"><span>Resume ↗</span></a>
+          <span class="nav__sep" aria-hidden="true"></span>
+          <a class="start" href="index.html#footer"><span>Work with me</span></a>
+          <span class="dot" aria-hidden="true"></span>
+        </nav>
+      </div>
+      <button class="menu" aria-label="Open menu" type="button">Menu</button>
+
+      <div class="mobilenav__backdrop"></div>
+      <div class="mobilenav" id="mobile-navigation">
+        <div class="mobilenav__main">
+          <a href="index.html"><span>Home</span></a>
+          <a href="about.html"><span>About</span></a>
+          <a href="play.html"><span>Play</span></a>
+          <a href="assets/Harsh_Bhawsar_Resume.pdf" target="_blank" rel="noopener"><span>Resume ↗</span></a>
+          <a class="start" href="index.html#footer"><span>Work with me</span></a>
+        </div>
+        <div class="mobilenav__social monospace">
+          <a href="https://www.linkedin.com/in/harsh-bhawsar-ba25581b9/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://www.behance.net/harshbhawsar" target="_blank" rel="noopener">Behance ↗</a>
+          <a href="https://wa.me/917773892631" target="_blank" rel="noopener">WhatsApp ↗</a>
+          <a href="mailto:harshhbhawsar@gmail.com">Email ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- Sticky Top Bar with Back Link & Sidebar Toggle -->
+      <div class="cs-sticky-header">
+        <a href="index.html#works" class="cs-back-btn">← Back to Works</a>
+        <button type="button" class="cs-header-sidebar-toggle" id="csHeaderSidebarToggle" aria-label="Toggle sidebar" title="Toggle project details &amp; navigation">
+          <svg class="cs-sidebar-toggle-icon" width="22" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="1.5" width="20" height="15" rx="3.5"></rect>
+            <line x1="15.5" y1="1.5" x2="15.5" y2="16.5"></line>
+          </svg>
+          <span>Sections</span>
+        </button>
+      </div>
+
+      <!-- ================= PAGE LAYOUT: SLIDES + RIGHT SIDEBAR ================= -->
+      <div class="cs-page-layout">
+
+        <!-- Left: Presentation Canvas -->
+        <div class="cs-presentation-pane">
+          <div class="cs-slides-fullscreen">
+            <h1 class="visually-hidden">SAVW Internship Report</h1>
+            <style>
+  .savw-book-section {
+    width: 100%;
+    min-height: calc(100vh - 140px);
+    padding: clamp(28px, 4vw, 56px) 0 clamp(40px, 5vw, 68px);
+    background: #0a0a0c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .savw-book-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: clamp(20px, 3vw, 36px);
+  }
+  .savw-book-eyebrow-text {
+    font-family: "Geist Mono", "PPNeueMontrealMono-Book", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #00E676;
+    text-transform: uppercase;
+  }
+  .savw-book-eyebrow-line {
+    display: block;
+    width: 44px;
+    height: 1.5px;
+    background: #00E676;
+    opacity: 0.6;
+  }
+  .savw-book-stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 2.5vw, 32px);
+    width: 100%;
+    max-width: 1180px;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+  .savw-book-arrow {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255,255,255,0.18);
+    background: rgba(255,255,255,0.06);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    z-index: 10;
+  }
+  .savw-book-arrow:hover:not(:disabled) {
+    background: #ffffff;
+    color: #0a0a0c;
+    border-color: #ffffff;
+    transform: scale(1.06);
+  }
+  .savw-book-arrow:disabled {
+    opacity: 0.25;
+    cursor: default;
+    pointer-events: none;
+  }
+  .savw-book-container {
+    position: relative;
+    display: flex;
+    flex: 1;
+    max-width: 980px;
+    aspect-ratio: 2 / 1.414;
+    perspective: 2600px;
+    perspective-origin: 50% 50%;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.75);
+    border-radius: 4px;
+    background: #ffffff;
+  }
+  .savw-book-page {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    cursor: pointer;
+  }
+  .savw-book-page--left { border-radius: 4px 0 0 4px; }
+  .savw-book-page--right { border-radius: 0 4px 4px 0; }
+  .savw-book-img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+    background: #ffffff;
+  }
+  .savw-spine-shadow {
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 36px;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .savw-spine-shadow--left {
+    right: 0;
+    background: linear-gradient(to left, rgba(0,0,0,0.14) 0%, rgba(0,0,0,0.03) 55%, transparent 100%);
+  }
+  .savw-spine-shadow--right {
+    left: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.14) 0%, rgba(0,0,0,0.03) 55%, transparent 100%);
+  }
+  .savw-spine-line {
+    position: absolute;
+    top: 0; bottom: 0; left: 50%;
+    width: 1px;
+    background: rgba(0,0,0,0.18);
+    z-index: 4;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+  .savw-flip-page {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+    z-index: 8;
+    pointer-events: none;
+    will-change: transform;
+  }
+  .savw-flip-face {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .savw-flip-front { transform: rotateY(0deg); border-radius: 0 4px 4px 0; }
+  .savw-flip-back { transform: rotateY(180deg); border-radius: 4px 0 0 4px; }
+  .savw-flip-overlay {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0;
+    transition: opacity 0.6s ease; background: rgba(0,0,0,0.1);
+  }
+  .savw-book-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .savw-book-counter {
+    font-family: "Geist Mono", "PPNeueMontrealMono-Book", monospace;
+    font-size: 12px;
+    color: rgba(255,255,255,0.65);
+    letter-spacing: 0.5px;
+  }
+  .savw-book-progress {
+    width: 200px;
+    height: 3px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .savw-book-progress-fill {
+    height: 100%;
+    background: #00E676;
+    border-radius: 2px;
+    transition: width 0.35s ease;
+  }
+  @media (max-width: 640px) {
+    .savw-book-stage { gap: 8px; padding: 0 10px; }
+    .savw-book-arrow { width: 36px; height: 36px; }
+  }
+</style>
+            <div class="cs-stretch-board">
+              <section class="cs-slide-section" id="report-viewer">
+                <div class="savw-book-section" id="savwBookSection" aria-label="SAVW Internship Report Book Viewer">
+                  <div class="savw-book-eyebrow">
+                    <span class="savw-book-eyebrow-line"></span>
+                    <span class="savw-book-eyebrow-text">INTERNSHIP REPORT (CLICK PAGES OR ARROWS)</span>
+                    <span class="savw-book-eyebrow-line"></span>
+                  </div>
+                  <div class="savw-book-stage" id="savwBookStage">
+                    <button class="savw-book-arrow savw-book-arrow--left" id="savwPrev" aria-label="Previous page" disabled>
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <div class="savw-book-container" id="savwBook">
+                      <div class="savw-book-page savw-book-page--left" id="savwPageLeft" title="Click to go back">
+                        <img class="savw-book-img" id="savwImgLeft" src="assets/harsh/savw-pages/page-01.webp" alt="Report page 1" draggable="false">
+                        <div class="savw-spine-shadow savw-spine-shadow--left"></div>
+                      </div>
+                      <div class="savw-flip-page" id="savwFlipPage" style="display: none;">
+                        <div class="savw-flip-face savw-flip-front">
+                          <img class="savw-book-img" id="savwFlipFrontImg" src="" alt="" draggable="false">
+                          <div class="savw-flip-overlay" id="savwFlipFrontOverlay"></div>
+                        </div>
+                        <div class="savw-flip-face savw-flip-back">
+                          <img class="savw-book-img" id="savwFlipBackImg" src="" alt="" draggable="false">
+                          <div class="savw-flip-overlay" id="savwFlipBackOverlay"></div>
+                        </div>
+                      </div>
+                      <div class="savw-book-page savw-book-page--right" id="savwPageRight" title="Click to turn page">
+                        <img class="savw-book-img" id="savwImgRight" src="assets/harsh/savw-pages/page-02.webp" alt="Report page 2" draggable="false">
+                        <div class="savw-spine-shadow savw-spine-shadow--right"></div>
+                      </div>
+                      <div class="savw-spine-line" aria-hidden="true"></div>
+                    </div>
+                    <button class="savw-book-arrow savw-book-arrow--right" id="savwNext" aria-label="Next page">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                  </div>
+                  <div class="savw-book-footer">
+                    <span class="savw-book-counter" id="savwCounter">Pages 1 – 2 of 30</span>
+                    <div class="savw-book-progress" id="savwProgress">
+                      <div class="savw-book-progress-fill" id="savwProgressFill"></div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div><!-- /.cs-stretch-board -->
+
+            <!-- Bottom Navigation -->
+            <div class="cs-container">
+              <div class="cs-bottom-footer">
+                <div>
+                  <span style="font-family: 'Graphik', -apple-system, sans-serif; font-size: 12px; color: var(--cs-text-muted); display: block; margin-bottom: 6px;">Next Selected Work</span>
+                  <a href="kamo-ai.html" class="cs-next-work-link">
+                    <span>Kamo: AI Productivity Agent</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+                <a href="#top" class="cs-top-btn">Back to Top ↑</a>
+              </div>
+            </div>
+
+          </div><!-- /.cs-slides-fullscreen -->
+        </div><!-- /.cs-presentation-pane -->
+
+        <!-- Right: Sticky Collapsible Sidebar -->
+        <aside class="cs-right-sidebar" id="csSidebar" aria-label="SAVW Internship Report project details and navigation">
+          <div class="cs-sidebar-inner">
+            <div class="cs-sidebar-top-bar">
+              <span class="cs-sidebar-kicker">projects /</span>
+              <button type="button" class="cs-sidebar-close-btn" id="csSidebarClose" aria-label="Collapse sidebar" title="Collapse sidebar">
+                <svg class="cs-sidebar-toggle-icon" width="22" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="1.5" width="20" height="15" rx="3.5"></rect>
+                  <line x1="15.5" y1="1.5" x2="15.5" y2="16.5"></line>
+                </svg>
+              </button>
+            </div>
+
+            <h2 class="cs-sidebar-title">SAVW Internship</h2>
+            <p class="cs-sidebar-desc">Contributed to establishing UX research capabilities at Škoda Auto Volkswagen India through research planning, execution, and automotive user insights.</p>
+
+            <nav class="cs-sidebar-nav" aria-label="Case study sections">
+              <a href="#report-viewer" class="cs-sidebar-item active">30-Page Internship Report</a>
+            </nav>
+
+            <div class="cs-sidebar-meta">
+              <div class="cs-sidebar-meta-row">
+                <span class="cs-sidebar-meta-key">Project Type</span>
+                <span class="cs-sidebar-meta-val">UX Research Internship</span>
+              </div>
+              <div class="cs-sidebar-meta-row">
+                <span class="cs-sidebar-meta-key">Organization</span>
+                <span class="cs-sidebar-meta-val">Škoda Auto Volkswagen India Pvt. Ltd. (Technology Center Pune)</span>
+              </div>
+              <div class="cs-sidebar-meta-row">
+                <span class="cs-sidebar-meta-key">Domain</span>
+                <span class="cs-sidebar-meta-val">Automotive</span>
+              </div>
+              <div class="cs-sidebar-meta-row">
+                <span class="cs-sidebar-meta-key">Duration</span>
+                <span class="cs-sidebar-meta-val">Mar 2026 – Jul 2026</span>
+              </div>
+              <div class="cs-sidebar-meta-row">
+                <span class="cs-sidebar-meta-key">Supervised by</span>
+                <span class="cs-sidebar-meta-val">Mr. Omkar Divekar (Lead – Product Optimization)</span>
+              </div>
+              <div class="cs-sidebar-meta-row">
+                <span class="cs-sidebar-meta-key">Outcome</span>
+                <span class="cs-sidebar-meta-val">Established foundational UX research capabilities; surveyed 60+ participants &amp; benchmarked competitor vehicles.</span>
+              </div>
+            </div>
+
+          </div>
+        </aside>
+
+      </div><!-- /.cs-page-layout -->
+
+      <!-- Mobile Backdrop Overlay -->
+      <div class="cs-sidebar-backdrop" id="csSidebarBackdrop"></div>
+
+    </main>
+
+    <!-- Custom pixel cursor -->
+    <div class="cursor" aria-hidden="true" data-ttl="0.22">
+      <div class="cursor__inner"></div>
+      <div class="cursor__dot" id="cursorDot" aria-hidden="true"></div>
+      <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="position:absolute;width:0;height:0;pointer-events:none;" aria-hidden="true">
+        <defs>
+          <filter id="gooey">
+            <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="3.2"></feGaussianBlur>
+            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9" result="goo"></feColorMatrix>
+            <feComposite in="SourceGraphic" in2="goo" operator="atop"></feComposite>
+          </filter>
+        </defs>
+      </svg>
+    </div>
+
+  </div><!-- /.wrapper -->
+
+  <script src="js/libs/gsap.min.js"></script>
+  <script src="js/case-study.js?v=100.0"></script>
+  <script>
+    (function() {
+      'use strict';
+      const TOTAL_PAGES = 30;
+      const BASE = 'assets/harsh/savw-pages/';
+      const pages = [];
+      for (let i = 1; i <= TOTAL_PAGES; i++) {
+        pages.push(BASE + 'page-' + String(i).padStart(2, '0') + '.webp');
+      }
+      const spreads = [];
+      for (let i = 0; i < TOTAL_PAGES; i += 2) {
+        spreads.push([i, i + 1]);
+      }
+      let currentSpread = 0;
+      let isAnimating = false;
+      const DURATION = 620;
+
+      const elBook = document.getElementById('savwBook');
+      const elPageLeft = document.getElementById('savwPageLeft');
+      const elPageRight = document.getElementById('savwPageRight');
+      const elImgLeft = document.getElementById('savwImgLeft');
+      const elImgRight = document.getElementById('savwImgRight');
+      const elFlip = document.getElementById('savwFlipPage');
+      const elFlipFrontImg = document.getElementById('savwFlipFrontImg');
+      const elFlipBackImg = document.getElementById('savwFlipBackImg');
+      const elPrev = document.getElementById('savwPrev');
+      const elNext = document.getElementById('savwNext');
+      const elCounter = document.getElementById('savwCounter');
+      const elFill = document.getElementById('savwProgressFill');
+
+      function updateUI(idx) {
+        elPrev.disabled = idx === 0;
+        elNext.disabled = idx === spreads.length - 1;
+        const sp = spreads[idx];
+        elCounter.textContent = 'Pages ' + (sp[0] + 1) + ' – ' + (sp[1] + 1) + ' of ' + TOTAL_PAGES;
+        elFill.style.width = ((idx / (spreads.length - 1)) * 100) + '%';
+      }
+
+      function preload(idx) {
+        if (idx >= 0 && idx < spreads.length) {
+          spreads[idx].forEach(function(p) {
+            const img = new Image();
+            img.src = pages[p];
+          });
+        }
+      }
+
+      function flipForward() {
+        if (isAnimating || currentSpread >= spreads.length - 1) return;
+        isAnimating = true;
+        const targetSpread = currentSpread + 1;
+        const currentR = spreads[currentSpread][1];
+        const nextL = spreads[targetSpread][0];
+        const nextR = spreads[targetSpread][1];
+        elImgRight.src = pages[nextR];
+        elFlip.style.left = '50%';
+        elFlip.style.right = 'auto';
+        elFlip.style.transformOrigin = 'left center';
+        elFlipFrontImg.src = pages[currentR];
+        elFlipBackImg.src = pages[nextL];
+        elFlip.style.transition = 'none';
+        elFlip.style.transform = 'rotateY(0deg)';
+        elFlip.style.display = 'block';
+        void elFlip.offsetWidth;
+        elFlip.style.transition = 'transform ' + DURATION + 'ms cubic-bezier(0.25, 1, 0.5, 1)';
+        elFlip.style.transform = 'rotateY(-180deg)';
+        setTimeout(function() {
+          elImgLeft.src = pages[nextL];
+          elFlip.style.display = 'none';
+          elFlip.style.transition = 'none';
+          elFlip.style.transform = 'rotateY(0deg)';
+          elFlipFrontImg.src = '';
+          elFlipBackImg.src = '';
+          currentSpread = targetSpread;
+          isAnimating = false;
+          updateUI(currentSpread);
+          preload(currentSpread + 1);
+        }, DURATION + 20);
+      }
+
+      function flipBackward() {
+        if (isAnimating || currentSpread <= 0) return;
+        isAnimating = true;
+        const targetSpread = currentSpread - 1;
+        const currentL = spreads[currentSpread][0];
+        const prevL = spreads[targetSpread][0];
+        const prevR = spreads[targetSpread][1];
+        elImgLeft.src = pages[prevL];
+        elFlip.style.left = '0';
+        elFlip.style.right = 'auto';
+        elFlip.style.transformOrigin = 'right center';
+        elFlipFrontImg.src = pages[currentL];
+        elFlipBackImg.src = pages[prevR];
+        elFlip.style.transition = 'none';
+        elFlip.style.transform = 'rotateY(0deg)';
+        elFlip.style.display = 'block';
+        void elFlip.offsetWidth;
+        elFlip.style.transition = 'transform ' + DURATION + 'ms cubic-bezier(0.25, 1, 0.5, 1)';
+        elFlip.style.transform = 'rotateY(180deg)';
+        setTimeout(function() {
+          elImgRight.src = pages[prevR];
+          elFlip.style.display = 'none';
+          elFlip.style.transition = 'none';
+          elFlip.style.transform = 'rotateY(0deg)';
+          elFlipFrontImg.src = '';
+          elFlipBackImg.src = '';
+          currentSpread = targetSpread;
+          isAnimating = false;
+          updateUI(currentSpread);
+          preload(currentSpread - 1);
+        }, DURATION + 20);
+      }
+
+      elNext.addEventListener('click', flipForward);
+      elPrev.addEventListener('click', flipBackward);
+      elPageRight.addEventListener('click', flipForward);
+      elPageLeft.addEventListener('click', flipBackward);
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowRight') flipForward();
+        if (e.key === 'ArrowLeft') flipBackward();
+      });
+
+      let touchStartX = 0;
+      elBook.addEventListener('touchstart', function(e) {
+        touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+      elBook.addEventListener('touchend', function(e) {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 40) {
+          if (dx < 0) flipForward();
+          else flipBackward();
+        }
+      }, { passive: true });
+
+      updateUI(0);
+      preload(1);
+    })();
+  </script>
+</body>
+</html>
